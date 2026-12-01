@@ -25,6 +25,10 @@
       "https://github.com/bmakrinik"
     ],
     "jobTitle": "Product Executive",
+    "subjectOf": [
+      { "@type": "SoftwareApplication", "name": "Verdict", "url": "https://www.makrynikolas.com/verdict/", "applicationCategory": "BusinessApplication" },
+      { "@type": "SoftwareApplication", "name": "Dog-ear", "url": "https://www.makrynikolas.com/dog-ear/", "applicationCategory": "LifestyleApplication" }
+    ],
     "description": "Product executive with fifteen years of experience. Writing about marketplaces, product strategy, and the ideas in between."
   }
   </script>
@@ -51,225 +55,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231a1a1a'/><text y='72' x='50' text-anchor='middle' font-size='58' font-family='Georgia,serif' fill='%23f5f2ec'>B</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg: #f5f2ec;
-      --text: #1a1a1a;
-      --muted: #888;
-      --link-color: #1a1a1a;
-      --nav-width: 140px;
-    }
-
-    html {
-      font-size: 18px;
-      scroll-behavior: smooth;
-    }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: 'EB Garamond', Georgia, serif;
-      line-height: 1.7;
-      min-height: 100vh;
-    }
-
-    /* ── Layout ── */
-    .page {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 0 1.5rem;
-    }
-
-    /* ── Main content ── */
-    main {
-      padding: 4rem 0 8rem;
-    }
-
-    /* ── Header ── */
-    .site-header {
-      margin-bottom: 3rem;
-    }
-
-    .site-header h1 {
-      font-size: 1.15rem;
-      font-weight: 500;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      letter-spacing: -0.01em;
-    }
-
-    .tagline {
-      font-size: 0.88rem;
-      color: var(--muted);
-      margin-top: 0.4rem;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-
-    /* ── Tab nav ── */
-    .tab-nav {
-      display: flex;
-      gap: 1.4rem;
-      margin-top: 1.75rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid #ddd;
-    }
-
-    .tab-nav a {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 0.9rem;
-      color: var(--muted);
-      text-decoration: none;
-      transition: color 0.15s;
-    }
-
-    .tab-nav a:hover,
-    .tab-nav a.active { color: var(--text); }
-
-    /* ── Sections ── */
-    section {
-      display: none;
-    }
-
-    section.active {
-      display: block;
-    }
-
-    section h2 {
-      font-size: 0.78rem;
-      font-weight: 400;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--muted);
-      margin-bottom: 1.25rem;
-      padding-bottom: 0.6rem;
-      border-bottom: 1px solid #ddd;
-    }
-
-    /* ── About ── */
-    #about p {
-      margin-bottom: 1rem;
-      font-size: 1.05rem;
-    }
-
-    #about p:last-child { margin-bottom: 0; }
-
-    /* ── Writing & Talks ── */
-    .item-list { list-style: none; }
-
-    .item-list li {
-      padding: 1rem 0;
-      border-bottom: 1px solid #e0ddd7;
-    }
-
-    .item-list li:first-child { border-top: 1px solid #e0ddd7; }
-
-    .item-inner {
-      display: flex;
-      gap: 1rem;
-      align-items: flex-start;
-    }
-
-    .item-thumb {
-      width: 56px;
-      height: 56px;
-      object-fit: cover;
-      flex-shrink: 0;
-    }
-
-    .item-body { flex: 1; min-width: 0; }
-
-    .item-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 1rem;
-    }
-
-    .item-title {
-      font-size: 1.02rem;
-      color: var(--text);
-      text-decoration: none;
-    }
-
-    .item-title:hover { text-decoration: underline; text-underline-offset: 3px; }
-
-    .item-date {
-      font-size: 0.83rem;
-      color: var(--muted);
-      white-space: nowrap;
-      flex-shrink: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-
-    .item-desc {
-      font-size: 0.9rem;
-      color: var(--muted);
-      margin-top: 0.15rem;
-      font-style: italic;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    /* ── Links ── */
-    #links .link-list { list-style: none; }
-
-    #links .link-list li {
-      padding: 0.85rem 0;
-      border-bottom: 1px solid #e0ddd7;
-    }
-
-    #links .link-list li:first-child { border-top: 1px solid #e0ddd7; }
-
-    #links .link-list a {
-      font-size: 1.02rem;
-      color: var(--text);
-      text-decoration: none;
-      display: flex;
-      align-items: baseline;
-      gap: 0.5rem;
-    }
-
-    #links .link-list a:hover { text-decoration: underline; text-underline-offset: 3px; }
-
-    #links .link-list .link-sub {
-      font-size: 0.88rem;
-      color: var(--muted);
-      font-style: italic;
-    }
-
-    /* ── Placeholder ── */
-    .placeholder {
-      font-size: 0.88rem;
-      color: #bbb;
-      font-style: italic;
-      padding: 0.85rem 0;
-      border-top: 1px solid #e0ddd7;
-      border-bottom: 1px solid #e0ddd7;
-    }
-
-    /* ── Responsive ── */
-    @media (max-width: 640px) {
-      .page { padding: 0 1.25rem; }
-
-      .site-header h1 { font-size: 1rem; }
-
-      .tab-nav { gap: 1rem; }
-      .tab-nav a { font-size: 0.85rem; }
-
-      #about p { font-size: 0.97rem; }
-
-      .item-inner { gap: 0.75rem; }
-      .item-thumb { width: 48px; height: 48px; }
-      .item-title { font-size: 0.95rem; }
-      .item-desc { font-size: 0.85rem; }
-
-      #links .link-list a { font-size: 0.95rem; }
-    }
-  </style>
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <div class="page">
@@ -279,10 +65,11 @@
         <h1>Babis Makrynikolas</h1>
         <p class="tagline">Product builder and writer.</p>
         <nav class="tab-nav">
-          <a href="#" class="nav-link active" data-target="about">About</a>
-          <a href="#" class="nav-link" data-target="writing">Writing</a>
-          <a href="#" class="nav-link" data-target="talks">Talks</a>
-          <a href="#" class="nav-link" data-target="links">Links</a>
+          <a href="#about" class="nav-link active" data-target="about">About</a>
+          <a href="#projects" class="nav-link" data-target="projects">Projects</a>
+          <a href="#writing" class="nav-link" data-target="writing">Writing</a>
+          <a href="#talks" class="nav-link" data-target="talks">Talks</a>
+          <a href="#links" class="nav-link" data-target="links">Links</a>
         </nav>
       </header>
 
@@ -294,6 +81,35 @@
         <p>Babis holds an MBA from <a href="https://www.anderson.ucla.edu" target="_blank" rel="noopener" style="color:inherit;">UCLA Anderson</a> and a BSc in Banking and Financial Management from the <a href="https://www.unipi.gr/en/home/" target="_blank" rel="noopener" style="color:inherit;">University of Piraeus</a>.</p>
         <p>He writes regularly on <a href="https://bmak.substack.com" target="_blank" rel="noopener" style="color:inherit;">Rubik's Cube</a>, a Substack covering marketplace dynamics, product strategy, and the ideas in between.</p>
         <p>Outside of work, he is passionate about riddles and logic puzzles, and is currently working on a project in that space.</p>
+      </section>
+
+      <!-- ── Projects ── -->
+      <section id="projects">
+        <h2>Projects</h2>
+        <ul class="item-list">
+          <li>
+            <div class="item-inner">
+              <img class="item-thumb icon" src="/images/verdict/icon.png" alt="" width="56" height="56">
+              <div class="item-body">
+                <div class="item-row">
+                  <a href="/verdict/" class="item-title">Verdict</a>
+                </div>
+                <p class="item-desc">One prioritized queue for everything your AI agents and your tools need you to decide or review, with a memory of how you decide so agents get it right the first time.</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="item-inner">
+              <img class="item-thumb icon" src="/images/dog-ear/icon.png" alt="" width="56" height="56">
+              <div class="item-body">
+                <div class="item-row">
+                  <a href="/dog-ear/" class="item-title">Dog-ear</a>
+                </div>
+                <p class="item-desc">An offline-first reading app for saving articles and reading them in peace, with a Weekly Digest of new reading picked by an AI agent.</p>
+              </div>
+            </div>
+          </li>
+        </ul>
       </section>
 
       <!-- ── Writing ── -->
@@ -366,16 +182,24 @@
     const navLinks = document.querySelectorAll('.nav-link');
     const sections = document.querySelectorAll('section');
 
+    function showTab(target) {
+      if (!document.getElementById(target)) target = 'about';
+      navLinks.forEach(l => l.classList.toggle('active', l.dataset.target === target));
+      sections.forEach(s => s.classList.toggle('active', s.id === target));
+    }
+
     navLinks.forEach(link => {
       link.addEventListener('click', e => {
         e.preventDefault();
         const target = link.dataset.target;
-        navLinks.forEach(l => l.classList.remove('active'));
-        sections.forEach(s => s.classList.remove('active'));
-        link.classList.add('active');
-        document.getElementById(target).classList.add('active');
+        showTab(target);
+        history.replaceState(null, '', target === 'about' ? location.pathname : '#' + target);
       });
     });
+
+    // Open the tab named in the URL (e.g. /#projects from a project page)
+    showTab(location.hash.slice(1) || 'about');
+    window.addEventListener('hashchange', () => showTab(location.hash.slice(1) || 'about'));
 
     // ── Substack RSS feed ──
     const RSS_URL = 'https://bmak.substack.com/feed';
