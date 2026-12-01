@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verdict · Babis Makrynikolas</title>
+
+  <meta name="description" content="Verdict is one prioritized queue for everything your AI agents and your tools need you to decide or review, with a memory of how you decide. A project by Babis Makrynikolas.">
+  <meta name="author" content="Babis Makrynikolas">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.makrynikolas.com/verdict/">
+
+  <meta property="og:title" content="Verdict">
+  <meta property="og:description" content="One prioritized queue for everything your AI agents and your tools need you to decide or review.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.makrynikolas.com/verdict/">
+  <meta property="og:image" content="https://www.makrynikolas.com/images/verdict/queue.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@bmakrynik">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Verdict",
+    "url": "https://www.makrynikolas.com/verdict/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web (PWA)",
+    "description": "One prioritized queue for everything your AI agents and your tools need you to decide or review, with a memory of how you decide.",
+    "author": { "@type": "Person", "name": "Babis Makrynikolas", "url": "https://www.makrynikolas.com" }
+  }
+  </script>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-55HVPGSVE3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-55HVPGSVE3');
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231a1a1a'/><text y='72' x='50' text-anchor='middle' font-size='58' font-family='Georgia,serif' fill='%23f5f2ec'>B</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="page">
+    <main class="project">
+
+      <a href="/#projects" class="back-link">← Babis Makrynikolas</a>
+
+      <header class="project-head">
+        <img src="/images/verdict/icon.png" alt="" width="64" height="64">
+        <div>
+          <h1>Verdict</h1>
+          <p class="project-sub">Decision queue for AI agents · Web and phone · Not publicly available yet</p>
+        </div>
+      </header>
+
+      <p class="lede">One prioritized queue for everything your agents and your tools need you to decide or review, plus the projects you run yourself, and a memory of how you decide so your agents get it right the first time.</p>
+
+      <div class="shots wide">
+        <figure>
+          <img src="/images/verdict/queue.png" alt="The queue: a P0 decision from an infrastructure agent, with its recommended option highlighted" width="1600" height="1000" loading="lazy">
+          <figcaption>The queue: an urgent decision from an infrastructure agent, with its recommended option highlighted.</figcaption>
+        </figure>
+      </div>
+
+      <h2>Why</h2>
+      <p>As you run more agents (coding sessions, scheduled jobs, pipelines), every one that needs a human opens another place to check. That causes three problems:</p>
+      <ul>
+        <li><strong>Context switching.</strong> You hunt across chats, PR tabs and Slack threads to find what's blocked on you.</li>
+        <li><strong>No priority.</strong> A blocked, urgent decision looks the same as an idle FYI.</li>
+        <li><strong>No memory.</strong> You keep making the same correction, because nothing records your judgment and passes it back to the agents.</li>
+      </ul>
+      <p>Verdict puts everything that needs you in one place, sorted by priority, so you can clear it in batches by keyboard or voice. The idea came from Brian Armstrong's description of running lead agents under a chief-of-staff agent, with everything he needs to decide arriving in one prioritized queue.</p>
+
+      <h2>What comes into the queue</h2>
+      <p><strong>Agents</strong> post items:</p>
+      <ul>
+        <li>a decision between options, with one recommended</li>
+        <li>a review with screenshots and a video demo</li>
+        <li>a question</li>
+        <li>an FYI</li>
+        <li>an action they want to take (send an email, post to Slack, block time, create a task), which runs only when you approve it</li>
+      </ul>
+      <p><strong>Your tools</strong> sync in what needs you: unread email that needs a reply, calendar invites waiting for an answer, and Slack DMs and mentions.</p>
+
+      <div class="shots wide">
+        <figure>
+          <img src="/images/verdict/review.png" alt="A review item with a before-and-after table, two screenshots and links to the PR" width="1600" height="1000" loading="lazy">
+          <figcaption>A review: an agent asks you to approve a pull request, with a before-and-after table and screenshots attached.</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/verdict/action.png" alt="An agent's proposed Slack post, waiting for Approve and post" width="1600" height="1000" loading="lazy">
+          <figcaption>An action waiting for approval: the agent's Slack post goes out only when you press "Approve &amp; post".</figcaption>
+        </figure>
+      </div>
+
+      <h2>How you work it</h2>
+      <ul>
+        <li><strong>Clear the queue with the keyboard or by voice.</strong> Every action has a key and a spoken command: accept the recommendation, pick an option, reply, snooze, dismiss, or mark it as waiting on someone else.</li>
+        <li><strong>Replies go out from where they came.</strong> Email replies are sent from Gmail, Slack replies from Slack, and invite answers go back to Google Calendar.</li>
+        <li><strong>Close the loop.</strong> A decision goes straight back to the agent that asked, which then continues.</li>
+        <li><strong>Run your own projects</strong>, like "Renew insurance". Each project shows the next task from Asana or Linear, related events, email and Slack messages, and you can act on them without leaving it.</li>
+      </ul>
+
+      <div class="shots wide">
+        <figure>
+          <img src="/images/verdict/keyboard.png" alt="The keyboard and voice help overlay" width="1600" height="1000" loading="lazy">
+          <figcaption>Keyboard and voice: every action has a key and a spoken command.</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/verdict/project.png" alt="The Renew insurance project page" width="1600" height="1000" loading="lazy">
+          <figcaption>A project, with its next task, next event and quick actions.</figcaption>
+        </figure>
+      </div>
+
+      <h2>Memory</h2>
+      <p>Every decision is logged with its context and your comment. Verdict learns your preferences from that log and hands them to your agents, so their drafts improve before they reach you. The Memory page shows what it has learned about how you decide, and whether it's working.</p>
+
+      <div class="shots wide">
+        <figure>
+          <img src="/images/verdict/memory.png" alt="The Memory page with metrics and an empty memories list" width="1600" height="1000" loading="lazy">
+          <figcaption>Memory: what Verdict has learned, and whether it's helping.</figcaption>
+        </figure>
+      </div>
+
+      <h2>Works with</h2>
+      <p>Claude Code, claude.ai and ChatGPT agents connect over MCP or a simple HTTP API. On the tools side: Gmail, Google Calendar, Slack, Asana, Linear and Notion. Verdict installs as an app on phones and computers.</p>
+
+      <p class="fine-print">The screenshots use sample data, and the images attached to the review item are placeholders.</p>
+
+    </main>
+  </div>
+</body>
+</html>
